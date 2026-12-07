@@ -1,293 +1,303 @@
+
+
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Ava & Tomas</title>
+<title>Morrow & Mill | Carnivore Flour</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
 <style>
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
-body{
-font-family:'Montserrat',sans-serif;
-background:#faf9f7;
-color:#222;
-line-height:1.8;
-}
+html{scroll-behavior:smooth}
 
-.hero{
-height:100vh;
-background:
-linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
-url('IMG_1148.jpeg');
-background-size:cover;
-background-position:center;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-color:white;
-padding:20px;
-}
+body{margin:0;background:#f4f0e6;color:#26372d;font-family:'DM Sans',sans-serif}
 
-.hero-content h1{
-font-size:5rem;
-font-family:'Cormorant Garamond',serif;
-margin-bottom:10px;
-}
+a{color:inherit;text-decoration:none}
 
-.hero-content p{
-font-size:1.3rem;
-}
+.announcement{background:#26372d;color:white;text-align:center;padding:11px;font-size:11px;letter-spacing:2px}
 
-section{
-padding:80px 10%;
-}
+header{padding:24px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d9d5c8}
 
-.section-title{
-font-family:'Cormorant Garamond',serif;
-font-size:3rem;
-text-align:center;
-margin-bottom:40px;
-}
+.logo{font-weight:bold;letter-spacing:3px;font-size:19px}
 
-.countdown{
-display:flex;
-justify-content:center;
-align-items:center;
-gap:30px;
-max-width:900px;
-margin:auto;
-flex-wrap:nowrap;
-}
+.logo i{color:#c66f43}
 
-.count-box{
-flex:1;
-background:white;
-padding:25px;
-text-align:center;
-border-radius:12px;
-box-shadow:0 5px 20px rgba(0,0,0,.08);
-}
+nav{display:flex;gap:28px;font-size:13px}
 
-.count-number{
-font-size:3.5rem;
-font-weight:bold;
-}
+nav a:hover{color:#c66f43}
 
-.invitation-text{
-max-width:900px;
-margin:auto;
-text-align:center;
-font-size:1.15rem;
-}
+.hero{min-height:580px;padding:75px 9%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
 
-.details{
-max-width:700px;
-margin:auto;
-text-align:center;
-font-size:1.1rem;
-line-height:2.3;
-}
+.eyebrow{color:#bd704b;font-size:11px;letter-spacing:3px;text-transform:uppercase}
 
-.gallery{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:20px;
-}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500;line-height:1.05}
 
-.gallery img{
-width:100%;
-height:400px;
-object-fit:cover;
-border-radius:12px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-}
+h1{font-size:clamp(52px,7vw,86px);margin:20px 0}
 
-footer{
-background:#f2efe9;
-text-align:center;
-padding:50px;
-margin-top:80px;
-}
+h1 em,h2 em{color:#65775b}
 
-@media(max-width:768px){
+.lead{line-height:1.9;color:#68695e;max-width:430px}
 
-.hero-content h1{
-font-size:3.5rem;
-}
+.button{display:inline-block;background:#26372d;color:white;padding:17px 24px;margin-top:20px;font-size:12px;letter-spacing:1px}
 
-.countdown{
-flex-wrap:wrap;
-}
+.art{height:440px;background:#d9d5bf;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 
-.count-box{
-min-width:150px;
-}
+.sun{position:absolute;width:300px;height:300px;border-radius:50%;background:#c77b4c}
+
+.package{position:relative;width:220px;height:310px;background:#f5ead5;box-shadow:15px 20px 35px #26372d40;transform:rotate(-5deg);padding:25px 15px;text-align:center;border:8px solid #eee2ca}
+
+.package small{font-size:8px;letter-spacing:2px}
+
+.package h2{font-size:30px;margin:35px 0 20px}
+
+.package h3{font-family:'Playfair Display',serif;font-size:19px}
+
+section.content{padding:100px 10%;text-align:center}
+
+.content h2{font-size:clamp(42px,5vw,65px)}
+
+.content p{max-width:570px;margin:25px auto;line-height:1.9;color:#68695e}
+
+.story{background:#e9e4d7}
+
+.product{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;text-align:left!important}
+
+.product-art{height:380px;background:#d9dfd0;display:flex;justify-content:center;align-items:center}
+
+.product-art .package{transform:rotate(4deg)}
+
+.product h2{font-size:55px}
+
+.ideas{background:#e9e4d7}
+
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px;text-align:left}
+
+.tile{height:180px;display:flex;align-items:center;justify-content:center;font:65px 'Playfair Display',serif}
+
+.one{background:#d7c5a8;color:#a65d3b}
+
+.two{background:#cbd3c2;color:#52664c}
+
+.three{background:#dfc6b4;color:#a65d3b}
+
+.tiles h3{font:22px 'Playfair Display',serif}
+
+.tiles p{font-size:13px;line-height:1.7;color:#68695e}
+
+.contact{background:#52664c;color:white}
+
+.contact h2 em{color:#e7b18b}
+
+.contact p{color:#eee}
+
+footer{padding:30px 7%;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#777}
+
+@media(max-width:700px){
+
+header{flex-direction:column;gap:20px}
+
+nav{gap:15px;flex-wrap:wrap;justify-content:center}
+
+.hero{grid-template-columns:1fr;padding:55px 7%}
+
+.art{height:370px}
+
+.product{grid-template-columns:1fr;gap:35px}
+
+.product-art{height:330px}
+
+.tiles{grid-template-columns:1fr}
+
+section.content{padding:75px 7%}
+
+footer{flex-direction:column;gap:15px}
 
 }
 
 </style>
+
 </head>
 
 <body>
 
-<header class="hero">
+<div class="announcement">A FRESH TAKE ON FLOUR IS COMING SOON</div>
 
-<div class="hero-content">
-<h1>Ava & Tomas</h1>
-<p>March 17, 2027</p>
-<p>St. Petersburg, Florida</p>
-</div>
+<header>
+
+<a class="logo" href="#">MORROW <i>&</i> MILL</a>
+
+<nav>
+
+<a href="#story">Our Story</a>
+
+<a href="#product">The Flour</a>
+
+<a href="#ideas">In The Kitchen</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
 
 </header>
 
-<section>
+<main>
 
-<h2 class="section-title">Countdown</h2>
+<section class="hero">
 
-<div class="countdown">
+<div>
 
-<div class="count-box">
-<div id="months" class="count-number">0</div>
-Months
+<p class="eyebrow">A different kind of pantry staple</p>
+
+<h1>Rethink what<br><em>flour can be.</em></h1>
+
+<p class="lead">Meet Morrow & Mill: a thoughtful new take on flour, made for people who like to ask what's possible in the kitchen.</p>
+
+<a class="button" href="#product">DISCOVER MORROW & MILL ↗</a>
+
 </div>
 
-<div class="count-box">
-<div id="weeks" class="count-number">0</div>
-Weeks
+<div class="art">
+
+<div class="sun"></div>
+
+<div class="package">
+
+<small>A NEW PANTRY STAPLE</small>
+
+<h2>MORROW<br>& MILL</h2>
+
+<hr>
+
+<h3>CARNIVORE<br>FLOUR</h3>
+
+<small>GOOD THINGS ARE GROWING</small>
+
 </div>
 
-<div class="count-box">
-<div id="days" class="count-number">0</div>
-Days
+</div>
+
+</section>
+
+<section class="content story" id="story">
+
+<p class="eyebrow">THE MORROW & MILL POINT OF VIEW</p>
+
+<h2>Curiosity belongs<br>in every kitchen.</h2>
+
+<p>We believe everyday ingredients deserve a second look. Morrow & Mill is here to bring a fresh perspective to the pantry, one thoughtful idea at a time.</p>
+
+</section>
+
+<section class="content product" id="product">
+
+<div class="product-art">
+
+<div class="package">
+
+<small>MORROW & MILL</small>
+
+<h2>Carnivore<br>Flour</h2>
+
+<hr>
+
+<h3>A NEW WAY TO CREATE</h3>
+
+</div>
+
+</div>
+
+<div>
+
+<p class="eyebrow">INTRODUCING</p>
+
+<h2>Meet your new<br><em>kitchen experiment.</em></h2>
+
+<p>Our carnivore flour is the idea at the heart of Morrow & Mill. We're preparing the product details, ingredients, nutrition information, and ideas for using it.</p>
+
+<p>More information coming soon!</p>
+
+<a class="button" href="#contact">GET IN TOUCH ↗</a>
+
+</div>
+
+</section>
+
+<section class="content ideas" id="ideas">
+
+<p class="eyebrow">FROM THE KITCHEN</p>
+
+<h2>Made for a little<br><em>creative thinking.</em></h2>
+
+<div class="tiles">
+
+<div>
+
+<div class="tile one">✳</div>
+
+<h3>Start with the basics</h3>
+
+<p>Simple ways to get to know the product.</p>
+
+</div>
+
+<div>
+
+<div class="tile two">〰</div>
+
+<h3>Try something new</h3>
+
+<p>Fresh kitchen ideas and recipes are on the way.</p>
+
+</div>
+
+<div>
+
+<div class="tile three">✳</div>
+
+<h3>Make it your own</h3>
+
+<p>Experiment and discover your own favorites.</p>
+
 </div>
 
 </div>
 
 </section>
 
-<section>
+<section class="content contact" id="contact">
 
-<h2 class="section-title">Join Us</h2>
+<p class="eyebrow">STAY IN THE LOOP</p>
 
-<div class="invitation-text">
+<h2>Good things are<br><em>on the horizon.</em></h2>
 
-<p>
-Together with their families, Ava and Tomas joyfully invite you to celebrate their wedding day.
-</p>
+<p>Have a question about Morrow & Mill? We'd love to hear from you.</p>
 
-<br>
-
-<p>
-As they begin this next chapter, they look forward to gathering with the people who have supported, encouraged, and loved them along the way.
-</p>
-
-<br>
-
-<p>
-Your presence would be a treasured part of this celebration, and they would be honored to share this unforgettable evening with you.
-</p>
-
-</div>
+<p>Contact information coming soon.</p>
 
 </section>
 
-<section>
-
-<h2 class="section-title">Wedding Details</h2>
-
-<div class="details">
-
-<p>
-<strong>Date</strong><br>
-March 17, 2027
-</p>
-
-<p>
-<strong>Time</strong><br>
-6:30 PM
-</p>
-
-<p>
-<strong>Location</strong><br>
-St. Petersburg, Florida
-</p>
-
-<p>
-<strong>Reception</strong><br>
-Dinner and refreshments will be provided.
-</p>
-
-<p>
-<strong>Guests</strong><br>
-Please refer to your invitation for guest information.
-</p>
-
-</div>
-
-</section>
-
-<section>
-
-<h2 class="section-title">Gallery</h2>
-
-<div class="gallery">
-
-<img src="IMG_1148.jpeg" alt="">
-<img src="IMG_3031.jpeg" alt="">
-<img src="IMG_6261.jpeg" alt="">
-<img src="IMG_0160.jpeg" alt="">
-<img src="IMG_0715.jpg" alt="">
-
-</div>
-
-</section>
+</main>
 
 <footer>
 
-<h3 style="font-family:'Cormorant Garamond',serif;font-size:2rem;">
-Ava & Tomas
-</h3>
+<a class="logo" href="#">MORROW <i>&</i> MILL</a>
 
-<p>March 17, 2027</p>
-<p>St. Petersburg, Florida</p>
+<p>© <span id="year"></span> Morrow & Mill. All rights reserved.</p>
+
+<a href="#">Back to top ↑</a>
 
 </footer>
 
 <script>
 
-const weddingDate = new Date("March 17, 2027");
-
-function updateCountdown(){
-
-const today = new Date();
-
-const difference =
-Math.floor((weddingDate - today)/(1000*60*60*24));
-
-const months = Math.floor(difference/30);
-const weeks = Math.floor((difference%30)/7);
-const days = difference%7;
-
-document.getElementById("months").innerHTML = months;
-document.getElementById("weeks").innerHTML = weeks;
-document.getElementById("days").innerHTML = days;
-
-}
-
-updateCountdown();
-setInterval(updateCountdown,60000);
-
-</script>
-
-</body>
-</html>
+document.getElementById("year").textContent=new Date().getFullYear();
