@@ -1,257 +1,164 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#17120f">
-  <meta name="description" content="Morrow & Mill Carnivore Flour — simple ingredients, purposeful food, and more creativity in the kitchen.">
-  <title>Morrow & Mill | Carnivore Flour</title>
-  <style>
-    :root{--ink:#17120f;--brown:#2a1b15;--brown2:#3a261c;--tan:#d7bd91;--cream:#f2e8d6;--orange:#b85b2b;--red:#74352c;--muted:#b9a991;--line:rgba(215,189,145,.24)}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:var(--ink);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
-    a{color:inherit;text-decoration:none}
-    button{font:inherit}
-    .topline{height:5px;background:linear-gradient(90deg,var(--red),var(--orange),var(--tan),var(--red))}
-    header{position:relative;z-index:2;background:rgba(23,18,15,.96);border-bottom:1px solid var(--line)}
-    .nav{max-width:1180px;margin:auto;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-size:clamp(21px,3vw,29px);font-weight:bold;letter-spacing:.07em;color:var(--tan);line-height:1.1}
-    .brand small{display:block;font:10px/1.5 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:6px}
-    .navlinks{display:flex;gap:25px;align-items:center;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--tan)}
-    .navlinks a:hover{color:#fff}
-    .cart-count{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:50%;background:var(--orange);color:white;margin-left:5px;font-size:11px}
-    .hero{min-height:590px;display:grid;place-items:center;text-align:center;padding:90px 7%;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#513322 0%,#2a1b15 42%,#17120f 78%)}
-    .hero:before,.hero:after{content:"";position:absolute;left:7%;right:7%;height:1px;background:linear-gradient(90deg,transparent,var(--tan),transparent);opacity:.65}
-    .hero:before{top:42px}
-    .hero:after{bottom:42px}
-    .hero-inner{max-width:850px;position:relative}
-    .eyebrow{font:11px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--orange)}
-    h1{font-size:clamp(46px,8vw,88px);line-height:.98;letter-spacing:.025em;margin:20px 0;color:var(--cream);font-weight:500}
-    h1 span{color:var(--tan);font-style:italic}
-    .hero p{max-width:620px;margin:25px auto 32px;color:#d2c2aa;font-size:18px}
-    .button{display:inline-block;border:1px solid var(--orange);background:var(--orange);color:#fff;padding:14px 25px;font:12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.2s}
-    .button:hover{background:#d16b37;border-color:#d16b37}
-    .button.secondary{background:transparent;border-color:var(--tan);color:var(--tan)}
-    .button.secondary:hover{background:var(--tan);color:var(--ink)}
-  .shields{
-  height:360px;
-  min-height:260px;
-  position:relative;
-  background-image:
-    linear-gradient(
-      90deg,
-      rgba(15,12,10,.22),
-      rgba(15,12,10,.05)
-    ),
-    url("https://images.unsplash.com/photo-1608032364895-0da67af36cd2?fit=crop&w=1600&q=80");
-
-  background-size:cover;
-  background-position:center 48%;
-  background-repeat:no-repeat;
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morrow & Mill | Carnivore Flour</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f4f0e6;color:#26372d;font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+.announcement{background:#26372d;color:white;text-align:center;padding:11px;font-size:11px;letter-spacing:2px}
+header{padding:24px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d9d5c8}
+.logo{font-weight:bold;letter-spacing:3px;font-size:19px}
+.logo i{color:#c66f43}
+nav{display:flex;gap:28px;font-size:13px}
+nav a:hover{color:#c66f43}
+.hero{min-height:580px;padding:75px 9%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+.eyebrow{color:#bd704b;font-size:11px;letter-spacing:3px;text-transform:uppercase}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500;line-height:1.05}
+h1{font-size:clamp(52px,7vw,86px);margin:20px 0}
+h1 em,h2 em{color:#65775b}
+.lead{line-height:1.9;color:#68695e;max-width:430px}
+.button{display:inline-block;background:#26372d;color:white;padding:17px 24px;margin-top:20px;font-size:12px;letter-spacing:1px}
+.art{height:440px;background:#d9d5bf;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.sun{position:absolute;width:300px;height:300px;border-radius:50%;background:#c77b4c}
+.package{position:relative;width:220px;height:310px;background:#f5ead5;box-shadow:15px 20px 35px #26372d40;transform:rotate(-5deg);padding:25px 15px;text-align:center;border:8px solid #eee2ca}
+.package small{font-size:8px;letter-spacing:2px}
+.package h2{font-size:30px;margin:35px 0 20px}
+.package h3{font-family:'Playfair Display',serif;font-size:19px}
+section.content{padding:100px 10%;text-align:center}
+.content h2{font-size:clamp(42px,5vw,65px)}
+.content p{max-width:570px;margin:25px auto;line-height:1.9;color:#68695e}
+.story{background:#e9e4d7}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;text-align:left!important}
+.product-art{height:380px;background:#d9dfd0;display:flex;justify-content:center;align-items:center}
+.product-art .package{transform:rotate(4deg)}
+.product h2{font-size:55px}
+.ideas{background:#e9e4d7}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px;text-align:left}
+.tile{height:180px;display:flex;align-items:center;justify-content:center;font:65px 'Playfair Display',serif}
+.one{background:#d7c5a8;color:#a65d3b}
+.two{background:#cbd3c2;color:#52664c}
+.three{background:#dfc6b4;color:#a65d3b}
+.tiles h3{font:22px 'Playfair Display',serif}
+.tiles p{font-size:13px;line-height:1.7;color:#68695e}
+.contact{background:#52664c;color:white}
+.contact h2 em{color:#e7b18b}
+.contact p{color:#eee}
+footer{padding:30px 7%;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#777}
+@media(max-width:700px){
+header{flex-direction:column;gap:20px}
+nav{gap:15px;flex-wrap:wrap;justify-content:center}
+.hero{grid-template-columns:1fr;padding:55px 7%}
+.art{height:370px}
+.product{grid-template-columns:1fr;gap:35px}
+.product-art{height:330px}
+.tiles{grid-template-columns:1fr}
+section.content{padding:75px 7%}
+footer{flex-direction:column;gap:15px}
 }
- .shields:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,18,15,.45),transparent 38%,rgba(23,18,15,.12))}
-    section.content{padding:88px 7%}
-    .inner{max-width:1040px;margin:auto}
-    .section-label{font:11px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--orange)}
-    h2{font-size:clamp(34px,5vw,52px);font-weight:500;line-height:1.1;color:var(--tan);margin:13px 0 28px}
-    .story{max-width:780px}
-    .story p{color:#d6c9b7;font-size:17px}
-    .story strong{color:var(--tan);font-size:19px}
-    .shop{background:linear-gradient(145deg,#2b1c15,#1d1511);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .product{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-    .product-art{min-height:360px;border:1px solid var(--line);background:radial-gradient(circle at 50% 38%,#61412a,#2b1c15 62%,#1b1410);display:grid;place-items:center;padding:35px;text-align:center}
-    .product-mark{border:1px solid rgba(215,189,145,.65);padding:40px 24px;width:min(100%,330px);box-shadow:inset 0 0 0 7px rgba(215,189,145,.06)}
-    .product-mark b{display:block;font-size:32px;letter-spacing:.06em;color:var(--tan);line-height:1.05}
-    .product-mark small{display:block;margin-top:15px;font:10px Arial,sans-serif;letter-spacing:.25em;color:var(--cream)}
-    .product-copy p{color:#d2c2aa}
-    .price{font-size:28px;color:var(--tan);margin:18px 0 5px}
-    .detail{font:12px Arial,sans-serif;letter-spacing:.08em;color:var(--muted)}
-    .quantity{display:flex;align-items:center;gap:12px;margin:22px 0}
-    .quantity button{width:34px;height:34px;border:1px solid var(--line);background:transparent;color:var(--tan);cursor:pointer}
-    .quantity span{min-width:20px;text-align:center}
-    .cart-panel{margin-top:28px;padding:20px;border:1px solid var(--line);background:rgba(0,0,0,.15);display:none}
-    .cart-panel.show{display:block}
-    .cart-line{display:flex;justify-content:space-between;gap:20px;color:#e6d8c3}
-    .cart-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
-    .values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:35px}
-    .value{border-top:1px solid var(--orange);padding-top:18px}
-    .value h3{color:var(--tan);font-size:21px;font-weight:500;margin:0 0 8px}
-    .value p{color:var(--muted);margin:0}
-    .contact{background:#211711;border-top:1px solid var(--line)}
-    .contact a{color:var(--tan);text-decoration:underline;text-underline-offset:4px}
-    .contact p{color:#d2c2aa}
-    footer{padding:28px 7%;text-align:center;color:#95836d;font:11px Arial,sans-serif;letter-spacing:.1em;border-top:1px solid var(--line)}
-    @media(max-width:700px){
-      .nav{align-items:flex-start;flex-direction:column}
-      .navlinks{gap:15px;flex-wrap:wrap}
-      .hero{min-height:510px}
-      .shields{height:260px}
-      .product{grid-template-columns:1fr;gap:30px}
-      .product-art{min-height:280px}
-      .values-grid{grid-template-columns:1fr;gap:22px}
-      section.content{padding:65px 7%}
-    }
-  </style>
+</style>
 </head>
 <body>
-  <div class="topline"></div>
-  <header>
-    <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#home">MORROW &amp; MILL<small>Pure life. More purpose.</small></a>
-      <div class="navlinks">
-        <a href="#story">Our Story</a>
-        <a href="#shop">Shop</a>
-        <a href="#values">Our Values</a>
-        <a href="#contact">Contact</a>
-        <a href="#shop">Cart <span class="cart-count" id="cartCount">0</span></a>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-inner">
-        <div class="eyebrow">A different way to create</div>
-        <h1>Less compromise.<br><span>More purpose.</span></h1>
-        <p>Morrow &amp; Mill Carnivore Flour brings creativity and satisfaction back into the kitchen with simple, thoughtfully chosen ingredients.</p>
-        <a class="button" href="#shop">Explore Carnivore Flour</a>
-      </div>
-    </section>
+<div class="announcement">A FRESH TAKE ON FLOUR IS COMING SOON</div>
 
-    <div class="shields" role="img" aria-label="A row of traditional Viking shields along a ship"></div>
+<header>
+<a class="logo" href="#">MORROW <i>&</i> MILL</a>
+<nav>
+<a href="#story">Our Story</a>
+<a href="#product">The Flour</a>
+<a href="#ideas">In The Kitchen</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-    <section class="content" id="story">
-      <div class="inner story">
-        <div class="section-label">The heart of Morrow &amp; Mill</div>
-        <h2>Our Story</h2>
-        <p>Morrow &amp; Mill began with a personal journey.</p>
-        <p>After facing autoimmune challenges, we started searching for a different way forward. We explored the carnivore lifestyle and began rethinking the foods we had always been told were good for us.</p>
-        <p>But we didn't want to give up the joy of food. We wanted something that felt special — something that brought creativity, satisfaction, and a little excitement back into the kitchen.</p>
-        <p>We believe people deserve to know what goes into their food. Too often, finding simple, thoughtfully made options can feel like a challenge. We wanted to create something different.</p>
-        <p>That's why we created Morrow &amp; Mill Carnivore Flour: a product built around simplicity, purpose, and no unnecessary fillers or additives.</p>
-        <p><strong>Less compromise. More purpose. Pure life.</strong></p>
-        <p>This is more than flour. It's part of a journey toward being more intentional about what we put on our tables.</p>
-      </div>
-    </section>
+<main>
+<section class="hero">
+<div>
+<p class="eyebrow">A different kind of pantry staple</p>
+<h1>Rethink what<br><em>flour can be.</em></h1>
+<p class="lead">Meet Morrow & Mill: a thoughtful new take on flour, made for people who like to ask what's possible in the kitchen.</p>
+<a class="button" href="#product">DISCOVER MORROW & MILL ↗</a>
+</div>
+<div class="art">
+<div class="sun"></div>
+<div class="package">
+<small>A NEW PANTRY STAPLE</small>
+<h2>MORROW<br>& MILL</h2>
+<hr>
+<h3>CARNIVORE<br>FLOUR</h3>
+<small>GOOD THINGS ARE GROWING</small>
+</div>
+</div>
+</section>
 
-    <section class="content shop" id="shop">
-      <div class="inner">
-        <div class="section-label">Made with purpose</div>
-        <h2>Shop Carnivore Flour</h2>
-        <div class="product">
-          <div class="product-art">
-            <div class="product-mark">
-              <b>MORROW<br>&amp; MILL</b>
-              <small>CARNIVORE FLOUR</small>
-              <small>LESS COMPROMISE · MORE PURPOSE</small>
-            </div>
-          </div>
-          <div class="product-copy">
-            <div class="section-label">The original blend</div>
-            <h2 style="font-size:38px;margin-bottom:12px">Carnivore Flour</h2>
-            <p>A simple, purposeful flour alternative made for bringing more creativity into the kitchen.</p>
-            <div class="price">$34.99</div>
-            <div class="detail">ONE BAG · APPROX. 1.53 LB · TWO RECIPE BATCHES</div>
-            <div class="quantity">
-              <button type="button" id="minus" aria-label="Decrease quantity">−</button>
-              <span id="quantity">1</span>
-              <button type="button" id="plus" aria-label="Increase quantity">+</button>
-            </div>
-            <button class="button" type="button" id="addCart">Add to Cart</button>
-            <div class="cart-panel" id="cartPanel" aria-live="polite">
-              <div class="cart-line">
-                <span id="cartDescription">Carnivore Flour × 0</span>
-                <strong id="cartTotal">$0.00</strong>
-              </div>
-              <div class="cart-actions">
-                <button class="button secondary" type="button" id="clearCart">Clear Cart</button>
-                <button class="button" type="button" id="checkout">Continue to Checkout</button>
-              </div>
-              <p class="detail">Checkout and payment processing are not connected yet. Contact us to arrange an order.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="content story" id="story">
+<p class="eyebrow">THE MORROW & MILL POINT OF VIEW</p>
+<h2>Curiosity belongs<br>in every kitchen.</h2>
+<p>We believe everyday ingredients deserve a second look. Morrow & Mill is here to bring a fresh perspective to the pantry, one thoughtful idea at a time.</p>
+</section>
 
-    <section class="content" id="values">
-      <div class="inner">
-        <div class="section-label">What matters to us</div>
-        <h2>Built Around Simplicity</h2>
-        <div class="values-grid">
-          <div class="value">
-            <h3>Thoughtful Ingredients</h3>
-            <p>We believe in knowing what goes into the food we make and share.</p>
-          </div>
-          <div class="value">
-            <h3>Purpose Over Compromise</h3>
-            <p>Created with intention for people looking for a different way to create in the kitchen.</p>
-          </div>
-          <div class="value">
-            <h3>More Kitchen Creativity</h3>
-            <p>Food should leave room for enjoyment, experimentation, and satisfaction.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="content product" id="product">
+<div class="product-art">
+<div class="package">
+<small>MORROW & MILL</small>
+<h2>Carnivore<br>Flour</h2>
+<hr>
+<h3>A NEW WAY TO CREATE</h3>
+</div>
+</div>
+<div>
+<p class="eyebrow">INTRODUCING</p>
+<h2>Meet your new<br><em>kitchen experiment.</em></h2>
+<p>Our carnivore flour is the idea at the heart of Morrow & Mill. We're preparing the product details, ingredients, nutrition information, and ideas for using it.</p>
+<p>More information coming soon!</p>
+<a class="button" href="#contact">GET IN TOUCH ↗</a>
+</div>
+</section>
 
-    <section class="content contact" id="contact">
-      <div class="inner">
-        <div class="section-label">Get in touch</div>
-        <h2>Contact Morrow &amp; Mill</h2>
-        <p>Questions about Morrow &amp; Mill Carnivore Flour? We'd love to hear from you.</p>
-        <p><a href="mailto:amazur2007@icloud.com">amazur2007@icloud.com</a></p>
-      </div>
-    </section>
-  </main>
+<section class="content ideas" id="ideas">
+<p class="eyebrow">FROM THE KITCHEN</p>
+<h2>Made for a little<br><em>creative thinking.</em></h2>
+<div class="tiles">
+<div>
+<div class="tile one">✳</div>
+<h3>Start with the basics</h3>
+<p>Simple ways to get to know the product.</p>
+</div>
+<div>
+<div class="tile two">〰</div>
+<h3>Try something new</h3>
+<p>Fresh kitchen ideas and recipes are on the way.</p>
+</div>
+<div>
+<div class="tile three">✳</div>
+<h3>Make it your own</h3>
+<p>Experiment and discover your own favorites.</p>
+</div>
+</div>
+</section>
 
-  <footer>© <span id="year"></span> MORROW &amp; MILL · LESS COMPROMISE. MORE PURPOSE. PURE LIFE.</footer>
+<section class="content contact" id="contact">
+<p class="eyebrow">STAY IN THE LOOP</p>
+<h2>Good things are<br><em>on the horizon.</em></h2>
+<p>Have a question about Morrow & Mill? We'd love to hear from you.</p>
+<p>Contact information coming soon.</p>
+</section>
+</main>
 
-  <script>
-    let quantity = 1;
-    let cart = 0;
-    const price = 34.99;
-    const quantityEl = document.getElementById('quantity');
-    const panel = document.getElementById('cartPanel');
+<footer>
+<a class="logo" href="#">MORROW <i>&</i> MILL</a>
+<p>© <span id="year"></span> Morrow & Mill. All rights reserved.</p>
+<a href="#">Back to top ↑</a>
+</footer>
 
-    function updateCart(){
-      document.getElementById('cartCount').textContent = cart;
-      document.getElementById('cartDescription').textContent = `Carnivore Flour × ${cart}`;
-      document.getElementById('cartTotal').textContent =
-        (cart * price).toLocaleString('en-US',{style:'currency',currency:'USD'});
-      panel.classList.toggle('show', cart > 0);
-    }
-
-    document.getElementById('minus').addEventListener('click',()=>{
-      quantity=Math.max(1,quantity-1);
-      quantityEl.textContent=quantity;
-    });
-
-    document.getElementById('plus').addEventListener('click',()=>{
-      quantity=Math.min(99,quantity+1);
-      quantityEl.textContent=quantity;
-    });
-
-    document.getElementById('addCart').addEventListener('click',()=>{
-      cart+=quantity;
-      updateCart();
-    });
-
-    document.getElementById('clearCart').addEventListener('click',()=>{
-      cart=0;
-      updateCart();
-    });
-
-    document.getElementById('checkout').addEventListener('click',()=>{
-      alert('Online checkout is not connected yet. Please email amazur2007@icloud.com to arrange your order.');
-    });
-
-    document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
